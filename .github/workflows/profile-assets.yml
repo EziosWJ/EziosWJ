@@ -1,0 +1,50 @@
+name: Generate Profile Assets
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Contribution Snake (Tokyo Night & Light)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#7aa2f7&color_dots=#ebedf0,#c0d6ff,#7aa2f7,#4c74d6,#294291
+            dist/github-snake-dark.svg?color_snake=#bb9af7&color_dots=#1a1b26,#242f4d,#3d59a1,#7aa2f7,#7dcfff
+
+      - name: Generate GitHub Profile Summary Cards (Tokyo Night)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Shanghai
+          THEME: tokyonight
+          ANIMATION: stagger
+          AUTO_PUSH: false
+
+      - name: Collect generated assets into dist
+        run: |
+          mkdir -p dist/cards
+          cp -r profile-summary-card-output/tokyonight/*.svg dist/cards/
+          ls -la dist dist/cards
+
+      - name: Publish generated SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
