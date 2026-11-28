@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 顶部动态波浪头图 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,45:24283b,75:414868,100:7aa2f7&height=210&section=header&text=EziosWJ&fontSize=64&fontAlignY=38&desc=%E8%B5%84%E6%B7%B1%E5%85%A8%E6%A0%88%E4%B8%8E%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88%20%E2%80%A2%20Go%20%26%20TypeScript&descAlignY=62&descSize=17&fontColor=c0caf5&animation=fadeIn" width="100%" alt="EziosWJ Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,45:24283b,75:414868,100:7aa2f7&height=210&section=header&text=EziosWJ&fontSize=64&fontAlignY=38&desc=%E8%B5%84%E6%B7%B1%E5%85%A8%E6%A0%88%E4%B8%8E%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88%20%E2%80%A2%20Go%20%2B%20TypeScript&descAlignY=62&descSize=17&fontColor=c0caf5&animation=fadeIn" width="100%" alt="EziosWJ Header Banner" />
 
 <!-- 动态打字机标语 -->
 <a href="https://github.com/EziosWJ">

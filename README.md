@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,45:24283b,75:414868,100:7aa2f7&height=210&section=header&text=EziosWJ&fontSize=64&fontAlignY=38&desc=Full-Stack%20Systems%20Architect%20%E2%80%A2%20Go%20%26%20TypeScript&descAlignY=62&descSize=17&fontColor=c0caf5&animation=fadeIn" width="100%" alt="EziosWJ Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,45:24283b,75:414868,100:7aa2f7&height=210&section=header&text=EziosWJ&fontSize=64&fontAlignY=38&desc=Full-Stack%20Systems%20Architect%20%E2%80%A2%20Go%20%2B%20TypeScript&descAlignY=62&descSize=17&fontColor=c0caf5&animation=fadeIn" width="100%" alt="EziosWJ Header Banner" />
 
 <!-- Dynamic Typing Tagline -->
 <a href="https://github.com/EziosWJ">
